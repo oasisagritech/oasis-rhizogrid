@@ -1,0 +1,12 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+node,U1,Logger,ESP32-S3 DevKitC-1,1,8,8,Choose a board with the named pins exposed
+node,SD1,Storage,3.3 V SPI microSD socket and 16 GB FAT32 card,1,5,5,Use a non-level-shifting socket
+node,RTC1,Clock,DS3231 and matching backup cell,1,3,3,3.3 V pull-ups; use a non-charging holder for a primary cell
+node,BOX1,Housing,"Shaded gasketed box with glands, wire, connectors and passives",1,5,5,Local electrical supplier; check sealing after drilling
+node,E1,Probes,"Pairs of identical graphite rods, epoxy, marked tube and cable",4,2,2,Seal the conductor joints above the exposed graphite
+node,U3,Converter,ADS1256 module with 7.68 MHz clock and 2.500 V reference,1,14,14,"3.3 V logic, 5 V analog"
+node,A1,Input board,Two MCP6004 with bias resistors and RC networks,1,5,5,Eight high-impedance followers
+node,S1,Soil temperature,Potted 10 kΩ B3950 NTC and 10 kΩ divider,1,2,2,Install at 25 cm
+node,M1,EC reference,Handheld AC conductivity meter and standards,1,12,12,Share the meter after checking calibration
+node,PWR1,Solar supply,"10 W panel, 1S LiFePO4 solar charger, protected 6 Ah cell, 5 V boost and fuse",1,34,34,Battery supplier; log charge and shade temperature
+node,A2,Midpoint buffer,MCP6001 rail-to-rail buffer,1,1,1,5 V supply

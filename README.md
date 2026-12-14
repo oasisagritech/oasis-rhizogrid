@@ -96,6 +96,9 @@ The first draft left the converter's input buffer off. Its input resistance is t
 3. Jougnot D, Linde N, Revil A, Doussan C (2012). Derivation of Soil‐Specific Streaming Potential Electrical Parameters from Hydrodynamic Characteristics of Partially Saturated Soils. *Vadose Zone Journal*. https://doi.org/10.2136/vzj2011.0086
 4. Dumont M, Takver X, Jarecke KM, Yilangai R, Slater L, Graham EB, Barnard HR, Sullivan PL, Singha K (2026). Self‐ and Electrodic‐Potential Response to Hydrological and Biogeochemical Processes in the Soil‐Tree Continuum. *Journal of Geophysical Research: Biogeosciences*. https://doi.org/10.1029/2025jg009375
 
+## Cite
+Haddad H. (2026). RhizoGrid v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200729
+
 ## License
 
 Software: MIT (`LICENSE`). Hardware design: CERN-OHL-P-2.0 (`LICENSE-HARDWARE.txt`). Documentation and data: CC BY 4.0 (`LICENSE-DOCS.txt`).

@@ -101,7 +101,8 @@ void initAdc() {
   pinMode(adcIn,OUTPUT); pinMode(adcOut,INPUT); pinMode(readyPin,INPUT);
   adcCommand(0xFE); delay(10); waitReady(); adcCommand(0x0F);
   digitalWrite(adcCs,LOW); transferAdc(0x50); transferAdc(3);
-  transferAdc(0x02); transferAdc(1);  // STATUS: input buffer on (about 80 Mohm, not 150 kohm) transferAdc(0); transferAdc(0xA1);
+  transferAdc(0x02); transferAdc(1);  // STATUS: input buffer on. MUX: AIN0 against AIN1.
+  transferAdc(0); transferAdc(0xA1);  // ADCON: gain 1. DRATE: 1000 samples/s.
   digitalWrite(adcCs,HIGH); delayMicroseconds(10);
   adcCommand(0xF0); delay(2); waitReady();
 }

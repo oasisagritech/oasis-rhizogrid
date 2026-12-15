@@ -1,8 +1,9 @@
 # RhizoGrid · Root-Zone Soil-Potential Array
 
-Crops & Water · Plant Bio-Signals & Physiology · Concept
+**Software prototype (TRL 3)** · Four-depth voltage logger. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
 
-Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
+Crops & Water · Plant Bio-Signals & Physiology
+
 
 Four probes record soil voltage differences down the root zone during irrigation. Paired plots test whether the depth profile changes after a recorded biochar application.
 
@@ -97,7 +98,7 @@ The first draft left the converter's input buffer off. Its input resistance is t
 4. Dumont M, Takver X, Jarecke KM, Yilangai R, Slater L, Graham EB, Barnard HR, Sullivan PL, Singha K (2026). Self‐ and Electrodic‐Potential Response to Hydrological and Biogeochemical Processes in the Soil‐Tree Continuum. *Journal of Geophysical Research: Biogeosciences*. https://doi.org/10.1029/2025jg009375
 
 ## Cite
-Haddad H. (2026). RhizoGrid v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200729
+Haddad H. (2026). RhizoGrid v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200729
 
 ## License
 

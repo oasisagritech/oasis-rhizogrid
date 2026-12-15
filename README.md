@@ -1,9 +1,10 @@
 # RhizoGrid · Root-Zone Soil-Potential Array
 
-**Software prototype (TRL 3)** · Four-depth voltage logger. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Four-depth voltage logger: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
-Crops & Water · Plant Bio-Signals & Physiology
+Crops & Water · Plant Bio-Signals & Physiology · Concept
 
+Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
 
 Four probes record soil voltage differences down the root zone during irrigation. Paired plots test whether the depth profile changes after a recorded biochar application.
 

@@ -1,0 +1,42 @@
+{
+  "box-base": {
+    "volume": 78283.0,
+    "bed_area": 12924.1,
+    "overhang": 248.5,
+    "size": [
+      141.8,
+      108.8,
+      40.4
+    ]
+  },
+  "box-lid": {
+    "volume": 32982.2,
+    "bed_area": 12897.8,
+    "overhang": 0.0,
+    "size": [
+      141.8,
+      108.8,
+      5.35
+    ]
+  },
+  "probe-collar": {
+    "volume": 8359.1,
+    "bed_area": 511.0,
+    "overhang": 61.6,
+    "size": [
+      50.0,
+      28.0,
+      16.0
+    ]
+  },
+  "stake-cap": {
+    "volume": 3676.3,
+    "bed_area": 479.3,
+    "overhang": 0.0,
+    "size": [
+      26.0,
+      26.0,
+      14.0
+    ]
+  }
+}

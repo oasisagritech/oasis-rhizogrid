@@ -74,11 +74,11 @@ module stake_cap() {
   }
 }
 
-if (part == "box-base") logger_base();
-if (part == "box-lid") logger_lid();
-if (part == "probe-collar") probe_collar();
-if (part == "stake-cap") stake_cap();
-if (part == "all") {
+mat_scale() if (part == "box-base") logger_base();
+mat_scale() if (part == "box-lid") logger_lid();
+mat_scale() if (part == "probe-collar") probe_collar();
+mat_scale() if (part == "stake-cap") stake_cap();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) logger_base();
   translate([0, 110, 0]) logger_lid();
   translate([175, 20, 0]) probe_collar();

@@ -1,0 +1,70 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "RhizoGrid"
+repo = "https://github.com/oasisagritech/oasis-rhizogrid"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.25200729"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "Four graphite probes record soil voltage differences down the root zone during irrigation. Paired plots test whether the depth profile changes after a recorded biochar application. Concept; nothing built yet. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.25200729"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "BOM.csv"
+manufacturing-instructions = "hardware/wiring.md"
+source = ["hardware/3d/oasis_lib.scad", "hardware/3d/rhizogrid.scad"]
+
+[[image]]
+location = "hardware/3d/preview.png"
+depicts = "Preview of the RhizoGrid design"
+
+[[part]]
+name = "box base"
+tsdc = "3DP"
+export = ["hardware/3d/stl/box-base.stl"]
+[part.outer-dimensions]
+width = 141.8
+depth = 108.8
+height = 40.4
+
+[[part]]
+name = "box lid"
+tsdc = "3DP"
+export = ["hardware/3d/stl/box-lid.stl"]
+[part.outer-dimensions]
+width = 141.8
+depth = 108.8
+height = 5.3
+
+[[part]]
+name = "probe collar"
+tsdc = "3DP"
+export = ["hardware/3d/stl/probe-collar.stl"]
+[part.outer-dimensions]
+width = 50.0
+depth = 28.0
+height = 16.0
+
+[[part]]
+name = "stake cap"
+tsdc = "3DP"
+export = ["hardware/3d/stl/stake-cap.stl"]
+[part.outer-dimensions]
+width = 26.0
+depth = 26.0
+height = 14.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.25200729"
+installation-guide = "README.md"

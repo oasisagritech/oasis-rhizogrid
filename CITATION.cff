@@ -5,14 +5,14 @@ type: software
 title: 'RhizoGrid: four-depth soil electrical potential logger'
 abstract: 'Graphite electrode pairs at four depths, buffered into a 24-bit converter, that log soil potential
   differences during irrigation, with a parts list, starter firmware and a paired-plot protocol for a
-  biochar treatment. Concept: nothing has been built or measured.
-  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
+  biochar treatment. Concept: nothing has been built or measured. Version 0.2.0 adds published software
+  checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.2.0
+version: 0.3.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-rhizogrid
 url: https://oasisagritech.org/products/rhizogrid/

@@ -99,7 +99,7 @@ The first draft left the converter's input buffer off. Its input resistance is t
 4. Dumont M, Takver X, Jarecke KM, Yilangai R, Slater L, Graham EB, Barnard HR, Sullivan PL, Singha K (2026). Self‐ and Electrodic‐Potential Response to Hydrological and Biogeochemical Processes in the Soil‐Tree Continuum. *Journal of Geophysical Research: Biogeosciences*. https://doi.org/10.1029/2025jg009375
 
 ## Cite
-Haddad H. (2026). RhizoGrid v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200729
+Haddad H. (2026). RhizoGrid v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200729
 
 ## Use of AI
 
